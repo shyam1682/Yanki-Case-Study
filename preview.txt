@@ -1,0 +1,194 @@
+Yanki Mobile UX Case Study — Webpage Brief & Context
+A complete handoff for another AI tool to create an interview-ready UX/Product Design case-study webpage.
+1. Creative Direction
+Create a polished, modern, responsive portfolio webpage for the Yanki Mobile UX transformation. The story must be about solving product complexity and improving the overall experience—not simply redesigning screens.
+Individual features should be evidence of design thinking, not the primary structure. Emphasize problem framing, information architecture, prioritization, scalability, accessibility, stakeholder balancing, iteration, validation and outcomes.
+2. Core Positioning
+Recommended title: Reimagining Yanki: Simplifying a Complex Jewish AI & Services Ecosystem
+Core thesis: Yanki was evolving into a broad ecosystem combining AI, human assistance, Jewish life tools, community and commerce. The UX challenge was to help users understand what Yanki can do, find the right capability at the right time, and complete tasks without unnecessary complexity.
+3. Project Metadata
+Role: UX / Product Designer
+Platform: Mobile
+Product: Yanki
+Project: Mobile UX transformation / redesign and enhancement
+Status: Pre-launch
+Focus: UX architecture, information hierarchy, interaction patterns, scalability, accessibility and feature enhancement
+4. Evidence Rules
+This is a pre-launch project. Do not invent conversion, retention, engagement, usability scores, user quotes, research statistics, stakeholder quotes or business impact.
+Do not present hypotheses as validated outcomes.
+Do not claim measured business results that do not exist.
+Clearly distinguish design outcomes from measured product outcomes.
+If evidence is unavailable, say so and explain how the solution was evaluated.
+Keep the case study credible and senior, not exaggerated.
+5. Product Context
+Yanki combines several different user needs and mental models.
+AI: Ask Yanki, AI Conversations, Memory, Tasks & Messages
+Human assistance: Personal Assistant
+Jewish life: Siddur, Zmanim / Next Mitzvah Time, Shabbat, Ask a Rabbi and Jewish resources
+Community: Feed, Preferences, My Activity, Events and Posts
+Commerce: Restaurants, Grocery and YankiShop / Marketplace
+Account/support: subscriptions, notifications, Get Help, personalization, theme and theme color
+The goal was not to make every capability behave identically. The goal was to create one coherent ecosystem while preserving feature-specific mental models.
+6. The Central Problem
+More capabilities do not automatically create a better experience.
+Feature overload and competing priorities
+Unclear information hierarchy
+Fragmented experiences and different mental models
+Discoverability problems
+Scalability as services, products, categories and conversations grow
+Business changes creating new UX requirements
+Balancing stakeholder requests with product hierarchy
+Accessibility across personalization and themes
+Need to handle empty, unavailable, archived, restricted and error states
+7. Constraints
+Existing product ecosystem and workflows
+Limited development scope, primarily frontend and minor backend changes
+Evolving business and stakeholder requirements
+Dynamic commerce content managed through BigCommerce
+Different interaction models across AI, human assistance, commerce, Jewish utilities and community
+Need for scalable rather than fixed-content layouts
+WCAG AA accessibility considerations
+Pre-launch status and limited real-world outcome data
+8. Research / Discovery Approach
+Product Audit
+Reviewed navigation, information hierarchy, inconsistent patterns, redundant interactions, discoverability gaps, missing states and scalability concerns.
+UX Pattern Research
+Reviewed established patterns across AI products, mobile commerce, search/discovery, personalization, notifications, subscriptions, settings and support. Used patterns as references for expected behavior, not as copies.
+Domain Understanding
+Understood feature context before designing. Shabbat is an example: the experience considers relevant Jewish context, timing and minimal information when the app is unavailable.
+Iterative Exploration
+Explored alternatives where hierarchy, discoverability, scalability or stakeholder requirements created tension; evaluated against usability, scalability, business requirements, accessibility and product hierarchy.
+9. UX Strategy
+Prioritize the user's goal, not the feature count.
+Use progressive disclosure to reveal complexity only when needed.
+Design scalable patterns that continue working as content grows.
+Create consistency through behavior, navigation, components, typography, spacing, accessibility and hierarchy—not by forcing every feature to look identical.
+Protect Yanki's primary AI value proposition while making secondary services discoverable.
+10. High-Value Design Decisions
+Home: Services Without Compromising AI
+Stakeholders wanted services such as Personal Assistant, Siddur and Marketplace exposed on Home. The challenge was to accommodate the requirement without letting secondary services consume the first fold or weaken AI prominence.
+Personal Assistant vs AI Conversations
+The experiences represent different services and mental models. They were not merged purely for visual simplicity; their distinction remains clear within one coherent product.
+Commerce & Order History
+Restaurants, Grocery and YankiShop are separate commerce experiences, but users can think about them as 'my orders'. A unified Order History supports a simpler account-level mental model.
+Restaurants: Business Model Change → UX Architecture
+The restaurant architecture evolved toward multiple stores where each city/location represents a store. The UX therefore needs location selection before restaurant discovery and a scalable hierarchy from location → restaurant → menu category → food item.
+YankiShop: Dynamic Content
+Marketplace categories and subcategories are managed dynamically through BigCommerce and can grow. The story should focus on scalable information architecture rather than fixed screens: dynamic content → hierarchy → discovery → search → products → product details.
+Theme & Accessibility
+Yanki supports theme personalization with Blue, Orange and Green choices. Light and Dark modes use appropriate shades to maintain readability. The story is personalization designed together with accessibility.
+Shabbat Experience
+During Shabbat, Yanki becomes unavailable. Rather than a generic maintenance state, the experience uses relevant timing information, a live counter and minimal respectful content without unnecessary actions.
+Edge States
+Empty states
+No search results
+Unavailable locations/services
+Archived conversations
+Subscription state changes
+Loading/error states
+Restricted experiences
+Dynamic content changes
+11. Design Evolution
+The key evolution was a shift in design mindset:
+Earlier: Feature → Screen → Interaction
+Evolved: User need → Problem → Mental model → Information architecture → Interaction → UI
+Ask why a screen needs to exist before deciding how it should look.
+Consider user expectations.
+Consider what happens when content grows.
+Design for failure, empty, unavailable and restricted states.
+Look for patterns reusable elsewhere in Yanki.
+12. Trade-offs
+Business requirement vs product hierarchy: expose additional services without allowing them to dominate Home.
+Simplicity vs scalability: avoid layouts that work only for today's content.
+Consistency vs feature-specific needs: standardize underlying patterns while allowing appropriate feature behavior.
+Personalization vs accessibility: support theme choices while maintaining readable Light/Dark variants.
+More information vs cognitive load: use progressive disclosure and prioritization.
+13. Final Solution / Design Outcomes
+Present the result as a stronger UX foundation, not a collection of prettier screens.
+Clearer hierarchy
+Better discoverability
+Scalable information architecture
+Stronger mental models
+Consistent interaction language
+Accessible personalization
+Better edge-case coverage
+Reusable UX patterns
+Better balance between business requirements and user experience
+14. Validation
+Because Yanki is pre-launch, validation should focus on design quality and problem coverage rather than invented business metrics.
+UX reviews against user goals and mental models
+Comparison with established mobile UX conventions
+Accessibility and color contrast evaluation
+Scalability reviews using increased content/category scenarios
+Stakeholder alignment and iteration
+Edge-case/state coverage reviews
+Do not imply measured user behavior unless real evidence is later provided.
+15. Outcomes — How to Talk About Success
+Use design outcomes, not fabricated product metrics.
+From feature collection → coherent ecosystem
+From screen-level solutions → reusable UX patterns
+From today's content → future-ready architecture
+From happy paths → complete experiences
+From visual personalization → accessible personalization
+From stakeholder requests → balanced UX solutions
+Preferred language: 'designed to reduce…', 'addresses…', 'enables…', 'establishes…'. Avoid claims such as increased conversion or retention without evidence.
+16. Learnings
+Complexity should be managed, not necessarily eliminated.
+Scalability is a UX responsibility.
+Constraints can improve design thinking by forcing solutions to work in product reality.
+Empty, unavailable and restricted states are part of the product.
+The strongest design decisions are often invisible because they reduce the complexity users need to think about.
+17. Recommended Webpage Structure
+Do not make every section equal-weight. Create a visual narrative where the story is primary and screens/visuals support the reasoning.
+Hero — Reimagining Yanki — Title, project description, role/platform/status, thesis and ecosystem visual.
+01 — The Challenge — Why Yanki needed more than a visual refresh.
+02 — The Product — High-level ecosystem, not a feature catalog.
+03 — The Complexity — Competing needs, mental models, constraints and scalability.
+04 — Finding the Patterns — Audit/research/discovery methods and insights.
+05 — The UX Strategy — Five principles as a visual framework.
+06 — Designing the System — 4–7 high-impact design decisions as evidence of problem solving.
+07 — From Complexity to Clarity — Selected design evolution visuals.
+08 — The Trade-offs — Business vs UX decisions in concise comparison cards.
+09 — The New Experience — Overall ecosystem and how pieces work together.
+10 — Validation — Honest pre-launch validation approach.
+11 — Outcomes — Design outcomes, not fabricated business metrics.
+12 — Learnings — Designer growth and key lessons.
+18. Visual / UI Direction
+Modern premium product-design portfolio aesthetic
+Editorial storytelling, generous whitespace and strong typography
+Restrained Yanki-inspired palette
+Cards, diagrams, timelines, comparison blocks and large typography
+Meaningful UX visualizations over decorative stock imagery
+Subtle motion only when it improves comprehension
+Responsive and accessible layout
+Strong contrast and readable body text
+Optional sticky/progressive section navigation
+Large section numbers/labels for narrative rhythm
+Screenshots should support specific claims; avoid unexplained galleries
+If actual screenshots are unavailable, use conceptual diagrams or clearly marked visual frames rather than inventing product screenshots
+19. What the Case Study Must NOT Become
+Not a feature-by-feature walkthrough
+Not a gallery of redesigned screens
+Not a generic UI redesign story
+Not a list of UX buzzwords
+Not a fabricated research case study
+Not a metrics-heavy case study when metrics do not exist
+Not a technical implementation document
+Not a competitor-copying narrative
+20. Interview Narrative
+Suggested framing:
+“I worked on transforming Yanki from a growing collection of features into a more coherent mobile ecosystem. The challenge wasn't simply visual redesign—it was figuring out how AI, human assistance, Jewish services, community and commerce could coexist without overwhelming users. I approached the project by identifying recurring UX problems, studying established patterns, understanding business and technical constraints, and creating scalable interaction models rather than solving every screen independently. A major part of my work was balancing competing priorities—for example, exposing additional services on Home while protecting the AI experience, adapting commerce UX to a changing business architecture, and introducing personalization without compromising accessibility. Because the product is pre-launch, I don't claim business metrics that don't exist. Instead, I focus on the stronger UX foundation established through clearer hierarchy, scalable architecture, better mental models, stronger edge-case coverage and reusable patterns.”
+21. Instructions to the AI Creating the Webpage
+Treat this document as the primary content and narrative source.
+Do not invent metrics, quotes, research statistics, validation results or business outcomes.
+Do not overemphasize technical implementation.
+Focus on problem solving, process, methods, reasoning, trade-offs and outcomes.
+Use individual features as evidence of broader UX thinking.
+Make the designer's contribution and decision-making visible throughout.
+Use concise webpage copy; do not dump this document into the UI.
+Convert relationships into visual diagrams where useful.
+Create strong narrative transitions between sections.
+Make the final page polished enough for a senior UX/Product Designer portfolio and interview review.
+The final page should answer: What was the problem? Why was it hard? How did the designer approach it? What decisions were made and why? What changed? What was learned?
+22. Final Case Study Thesis
+I transformed Yanki's growing collection of AI, Jewish services, community and commerce experiences into a more coherent, scalable and accessible mobile ecosystem by focusing on user goals, mental models, information hierarchy and reusable UX patterns rather than simply redesigning individual screens.

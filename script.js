@@ -10,6 +10,31 @@
   root.classList.add('js');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  /* Theme toggle ---------------------------------------------------------- */
+  const themeBtn = document.querySelector('[data-theme-toggle]');
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const applyTheme = (theme, persist) => {
+    root.setAttribute('data-theme', theme);
+    const next = theme === 'dark' ? 'light' : 'dark';
+    themeBtn.setAttribute('aria-label', `Switch to ${next} theme`);
+    themeBtn.setAttribute('title', `Switch to ${next} theme`);
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#0F1115' : '#FBFAF7');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (e) { /* storage blocked */ } }
+  };
+  if (themeBtn) {
+    applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
+    themeBtn.addEventListener('click', () => {
+      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+    });
+    // Follow the system setting until the visitor picks a theme themselves
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    mq.addEventListener('change', (e) => {
+      let saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (err) { /* ignore */ }
+      if (!saved) applyTheme(e.matches ? 'dark' : 'light', false);
+    });
+  }
+
   /* Scroll reveal -------------------------------------------------------- */
   const revealEls = document.querySelectorAll('.reveal');
   const showAll = () => revealEls.forEach((el) => el.classList.add('is-visible'));

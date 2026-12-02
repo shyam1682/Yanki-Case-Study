@@ -3,19 +3,351 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yanki Mobile UX Case Study</title>
-    
+    <title>Re-imagining Yanki · Mobile UX Case Study</title>
+    <meta name="description" content="A mobile UX transformation focused on simplifying product complexity, strengthening information architecture, improving discoverability, and creating a scalable foundation for an evolving AI-powered ecosystem.">
+    <meta name="theme-color" content="#FBFAF7">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Re-imagining Yanki">
+    <meta property="og:description" content="Turning a growing ecosystem into a simpler, more connected experience">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232E6DB4'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E">
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-header__title" href="#overview">Re-imagining Yanki</a>
+            <span class="site-header__current" aria-live="polite"></span>
+            <a class="site-header__toggle" href="#toc" data-toc-open aria-controls="toc" aria-expanded="false">
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Contents
+            </a>
+        </div>
+    </header>
+
+    <div class="shell">
+
+        <nav class="toc" id="toc" aria-label="Contents">
+            <div class="toc__head">
+                <span class="toc__label">Contents</span>
+                <a class="toc__close" href="#" data-toc-close>
+                    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Close</span>
+                </a>
+            </div>
+            <span class="toc__label toc__label--rail">Contents</span>
+            <ol class="toc__list">
+                <li><a href="#challenge">The Challenge</a></li>
+                <li><a href="#opportunity">The Opportunity</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#information-architecture">Information Architecture</a></li>
+                <li>
+                    <a href="#core-experience">Designing the Core Experience</a>
+                    <ol class="toc__sub">
+                        <li><a href="#home" data-parent="core-experience">01 Home</a></li>
+                        <li><a href="#ai" data-parent="core-experience">02 AI as an action layer</a></li>
+                        <li><a href="#tools-services" data-parent="core-experience">03 Tools &amp; Services</a></li>
+                        <li><a href="#location" data-parent="core-experience">04 Contextualizing</a></li>
+                        <li><a href="#personal-assistant" data-parent="core-experience">05 Personal Assistant</a></li>
+                    </ol>
+                </li>
+                <li><a href="#validation">Validation &amp; Learnings</a></li>
+            </ol>
+        </nav>
+
+        <main id="content" tabindex="-1">
+
+            <!-- ============ HERO ============ -->
+            <section class="hero" id="overview" aria-labelledby="hero-title">
+                <div class="hero__grid">
+                    <div class="hero__text">
+                        <h1 class="hero__title" id="hero-title" data-c="HERO-001">Re-imagining Yanki</h1>
+                        <p class="hero__subtitle" data-c="HERO-002">Turning a growing ecosystem into a simpler, more connected experience</p>
+                        <p class="hero__intro" data-c="HERO-003">A mobile UX transformation focused on simplifying product complexity, strengthening information architecture, improving discoverability, and creating a scalable foundation for an evolving AI-powered ecosystem.</p>
+                    </div>
+                    <div class="hero__media">
+                        <figure class="ph ph--hero" data-image-id="hero-device-mockup" style="--ar: 1/1">
+                            <div class="ph__frame" data-chrome>
+                                <span class="ph__id">hero-device-mockup</span>
+                                <span class="ph__desc">Two tilted iPhones: AI conversation landing and Home screen</span>
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+
+                <dl class="meta">
+                    <div class="meta__item">
+                        <dt data-c="HERO-004">My Role</dt>
+                        <dd data-c="HERO-005">Product Designer</dd>
+                    </div>
+                    <div class="meta__item">
+                        <dt data-c="HERO-006">Focus</dt>
+                        <dd><span data-c="HERO-007">UX Strategy · Research &amp; Insights · IA · Interaction Design · UI · AI Experience · Design Library</span> <span class="sticker" data-c="HERO-008">I did it all!</span></dd>
+                    </div>
+                    <div class="meta__item">
+                        <dt data-c="HERO-009">Scope</dt>
+                        <dd data-c="HERO-010">Existing experience enhancement + new feature design</dd>
+                    </div>
+                    <div class="meta__item">
+                        <dt data-c="HERO-011">Platform</dt>
+                        <dd data-c="HERO-012">Mobile (iOS &amp; Android)</dd>
+                    </div>
+                    <div class="meta__item">
+                        <dt data-c="HERO-013">Status</dt>
+                        <dd data-c="HERO-014">Designed &amp; implemented</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- ============ THE CHALLENGE ============ -->
+            <section class="section" id="challenge" aria-labelledby="challenge-label" data-toc-label="The Challenge">
+                <header class="section-head reveal">
+                    <h2 class="eyebrow" id="challenge-label" data-c="CHAL-001">The Challenge</h2>
+                    <h3 class="headline" data-c="CHAL-002">From a reactive assistant to a daily-life companion</h3>
+                </header>
+
+                <div class="split reveal">
+                    <div class="split__main prose">
+                        <p data-c="CHAL-003">YankiAi evolved from an AI assistant into a broader daily-life ecosystem spanning assistance, community, commerce, content, and Jewish tools.</p>
+                        <p data-c="CHAL-004">As it grew, fragmented journeys, inconsistent patterns, and discoverability gaps created an opportunity for a more cohesive, proactive, and user-centered experience.</p>
+                    </div>
+                    <blockquote class="split__aside pullquote">
+                        <p data-c="CHAL-005">I approached the project as a holistic UX transformation - balancing the existing product with new opportunities while establishing a more coherent foundation for future growth.</p>
+                    </blockquote>
+                </div>
+
+                <h4 class="lead-in reveal" data-c="CHAL-006">so the clear steps were ...</h4>
+                <div class="pending" data-chrome>Stage 3 · Flow strip · CHAL-007</div>
+
+                <h4 class="lead-in reveal" data-c="CHAL-008">and the work involved...</h4>
+                <div class="pending" data-chrome>Stage 3 · Chip grid · CHAL-009 – CHAL-018</div>
+            </section>
+
+            <!-- ============ THE OPPORTUNITY ============ -->
+            <section class="section" id="opportunity" aria-labelledby="opportunity-label" data-toc-label="The Opportunity">
+                <header class="section-head reveal">
+                    <h2 class="eyebrow" id="opportunity-label" data-c="OPP-001">The Opportunity</h2>
+                    <h3 class="headline" data-c="OPP-002">Evolving the product around how people actually use it</h3>
+                </header>
+
+                <div class="prose reveal">
+                    <p data-c="OPP-003">The existing product had strong capabilities, but its growth created opportunities to make the experience more intuitive, consistent, and useful. The work therefore expanded beyond visual redesign into improving how users discover, understand, and interact with the ecosystem.</p>
+                </div>
+
+                <div class="pending" data-chrome>Stage 3 · Data table · OPP-004 – OPP-012</div>
+                <div class="pending" data-chrome>Stage 3 · Comparison “The Shift...” · OPP-013 – OPP-017</div>
+            </section>
+
+            <!-- ============ RESEARCH ============ -->
+            <section class="section" id="research" aria-labelledby="research-label" data-toc-label="Research">
+                <header class="section-head reveal">
+                    <h2 class="eyebrow" id="research-label" data-c="RES-001">RESEARCH - Insights to Direction</h2>
+                    <h3 class="headline" data-c="RES-002">Competitive &amp; Ecosystem Analysis</h3>
+                </header>
+
+                <div class="split reveal">
+                    <div class="split__main prose">
+                        <p data-c="RES-003">Before restructuring the product, I analysed the existing experience to identify friction, discoverability gaps, feature relationships, and inconsistent patterns.</p>
+                        <p data-c="RES-004">Rather than treating one product as a direct competitor, I studied specialized experiences across the ecosystem to understand user expectations, interaction patterns, content structures, and opportunities for improvement.</p>
+                    </div>
+                    <blockquote class="split__aside pullquote">
+                        <p data-c="RES-005">The goal was to understand what to change, preserve, and evolve before redesigning.</p>
+                    </blockquote>
+                </div>
+
+                <div class="pending" data-chrome>Stage 3 · Insight notes · RES-006 – RES-011</div>
+                <div class="pending" data-chrome>Stage 3 · Competitor matrix · RES-012 – RES-025</div>
+            </section>
+
+            <!-- ============ INFORMATION ARCHITECTURE ============ -->
+            <section class="section" id="information-architecture" aria-labelledby="ia-label" data-toc-label="Information Architecture">
+                <header class="section-head reveal">
+                    <h2 class="eyebrow" id="ia-label" data-c="IA-001">Reframing the Product: Information Architecture</h2>
+                    <h3 class="headline" data-c="IA-002">From a growing set of features to one understandable product system</h3>
+                </header>
+
+                <div class="pending" data-chrome>Stage 3 · Tagged callout “The Strategic Shift” · IA-003 – IA-004</div>
+                <div class="pending" data-chrome>Stage 3 · Before / After comparison · IA-005 – IA-024</div>
+
+                <div class="subsection">
+                    <h3 class="subsection__title reveal" data-c="IA-025">The New Product Model</h3>
+                    <div class="prose reveal">
+                        <p data-c="IA-026">The primary destinations make the whole product legible at a glance.</p>
+                    </div>
+                    <div class="pending" data-chrome>Stage 3 · IA diagram, 5 destination cards · IA-027 – IA-050</div>
+                </div>
+
+                <div class="subsection">
+                    <h3 class="subsection__title reveal" data-c="IA-051">Services as a Scalable Hub</h3>
+                    <div class="split reveal">
+                        <div class="split__main">
+                            <div class="pending" data-chrome>Stage 3 · IA tree, Services hub · IA-052 – IA-063</div>
+                        </div>
+                        <blockquote class="split__aside pullquote">
+                            <p data-c="IA-064">Instead of exposing every capability at the primary navigation level, Services became a scalable hub for experiences users intentionally choose to explore.</p>
+                        </blockquote>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 class="subsection__title reveal" data-c="IA-065">Utilities vs. Services</h3>
+                    <div class="split reveal">
+                        <div class="split__main">
+                            <div class="pending" data-chrome>Stage 3 · IA diagram, Home + Ask Yanki → Everyday Utilities · IA-066 – IA-088</div>
+                        </div>
+                        <blockquote class="split__aside pullquote">
+                            <p data-c="IA-089">Utilities were treated as capabilities rather than destinations, available through Home shortcuts and relevant AI conversation sources without increasing navigation complexity.</p>
+                        </blockquote>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 class="subsection__title reveal" data-c="IA-090">Contextual access</h3>
+                    <div class="split reveal">
+                        <div class="split__main prose">
+                            <p data-c="IA-091">YankiAi contains a large ecosystem of AI capabilities, Jewish utilities, commerce, content, and assistance. Putting everything into navigation would create another layer of complexity.</p>
+                            <div class="pending" data-chrome>Stage 3 · Flow strip · IA-092</div>
+                        </div>
+                        <blockquote class="split__aside pullquote">
+                            <p data-c="IA-093">I designed multiple contextual entry points so the same capability could surface based on what the user is trying to accomplish.</p>
+                        </blockquote>
+                    </div>
+                    <div class="pending" data-chrome>Stage 3 · 4 contextual access cards · IA-094 – IA-134</div>
+                </div>
+            </section>
+
+            <!-- ============ DESIGNING THE CORE EXPERIENCE ============ -->
+            <section class="section" id="core-experience" aria-labelledby="core-label" data-toc-label="Designing the Core Experience">
+                <header class="section-head section-head--solo reveal">
+                    <h2 class="eyebrow" id="core-label" data-c="CORE-001">Designing the Core Experience</h2>
+                </header>
+
+                <article class="chapter" id="home" aria-labelledby="home-title" data-toc-label="01 Home">
+                    <h3 class="chapter__title reveal" id="home-title" data-c="HOME-001"><span class="chapter__num">01</span> - Home as a personalized starting point</h3>
+                    <div class="pending" data-chrome>Stage 4 · Annotated screen, 7 annotations · HOME-002 – HOME-022</div>
+                </article>
+
+                <article class="chapter" id="ai" aria-labelledby="ai-title" data-toc-label="02 AI as an action layer">
+                    <h3 class="chapter__title reveal" id="ai-title" data-c="AI-001"><span class="chapter__num">02</span> - AI as an action layer</h3>
+                    <div class="pending" data-chrome>Stage 4 · Annotated screen + feature gallery · AI-002 – AI-013</div>
+                    <div class="pending" data-chrome>Stage 3 · Ecosystem diagram “How Ai Connects the Ecosystem” · AI-014 – AI-031</div>
+                </article>
+
+                <article class="chapter" id="tools-services" aria-labelledby="svc-title" data-toc-label="03 Tools &amp; Services">
+                    <h3 class="chapter__title reveal" id="svc-title" data-c="SVC-001"><span class="chapter__num">03</span> - Tools &amp; Services</h3>
+                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + flow · SVC-002 – SVC-010</div>
+                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 8 features · SVC-011 – SVC-058</div>
+                </article>
+
+                <article class="chapter" id="location" aria-labelledby="loc-title" data-toc-label="04 Contextualizing the Experience">
+                    <h3 class="chapter__title reveal" id="loc-title" data-c="LOC-001"><span class="chapter__num">04</span> - Contextualizing the Experience</h3>
+                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + flow · LOC-002 – LOC-011</div>
+                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 3 features · LOC-012 – LOC-023</div>
+                </article>
+
+                <article class="chapter" id="personal-assistant" aria-labelledby="pa-title" data-toc-label="05 Personal Assistant">
+                    <h3 class="chapter__title reveal" id="pa-title" data-c="PA-001"><span class="chapter__num">05</span> - Personal Assistant as Human Support</h3>
+                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + AI vs PA comparison · PA-002 – PA-011</div>
+                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 2 features · PA-012 – PA-015</div>
+                    <div class="pending" data-chrome>Stage 3 · Data table · PA-016 – PA-022</div>
+                </article>
+            </section>
+
+            <!-- ============ VALIDATION & LEARNINGS ============ -->
+            <section class="section" id="validation" aria-labelledby="validation-label" data-toc-label="Validation &amp; Learnings">
+                <header class="section-head section-head--solo reveal">
+                    <h2 class="eyebrow" id="validation-label" data-c="VAL-001">Validation &amp; Learnings</h2>
+                </header>
+
+                <div class="reflect-group">
+                    <div class="reflect-group__intro reveal">
+                        <h3 class="subsection__title" data-c="VAL-002">Design Evaluation</h3>
+                        <p data-c="VAL-003">Throughout the redesign, I reviewed the experience across its core journeys to ensure the new structure was clear, consistent and practical to use.</p>
+                    </div>
+                    <ul class="reflect" role="list">
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-004">Navigation and feature discovery</h4>
+                            <p data-c="VAL-005">I reviewed how users could move between Home, AI Conversation, Tools &amp; Services and Human Assistant. The focus was on making key experiences accessible without making the navigation feel overloaded.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-006">AI and human assistance</h4>
+                            <p data-c="VAL-007">I evaluated the distinction between AI-powered responses and human-led support. AI Conversation was designed for asking questions, exploring information and accessing actionable responses, while Human Assistant was structured around ongoing requests and coordination.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-008">Location as shared context</h4>
+                            <p data-c="VAL-009">I reviewed how location selection and confirmation could support relevant experiences across the app, rather than treating location as an isolated feature.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-010">Consistency across features</h4>
+                            <p data-c="VAL-011">I reviewed the redesigned screens for consistent navigation, interaction patterns, spacing, hierarchy and component usage across the different features.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="reflect-group">
+                    <div class="reflect-group__intro reveal">
+                        <h3 class="subsection__title" data-c="VAL-012">Key Learnings</h3>
+                    </div>
+                    <ul class="reflect" role="list">
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-013">A broad product needs a clear starting point</h4>
+                            <p data-c="VAL-014">Yanki brings together many tools and services. Presenting everything with equal emphasis would make the experience difficult to navigate. A personalized Home experience helps establish a clear starting point while keeping the wider ecosystem accessible.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-015">AI should help users move forward, not just provide answers</h4>
+                            <p data-c="VAL-016">The value of AI extends beyond conversational responses. Actionable cards and relevant service entry points help connect information with the next step in the user's journey.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-017">Different types of assistance need different interaction models</h4>
+                            <p data-c="VAL-018">AI Conversation and Human Assistant serve different purposes. Keeping them distinct helps set expectations about the type of assistance users can receive and how their requests will be handled.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-019">Shared context can reduce repeated effort</h4>
+                            <p data-c="VAL-020">Location is relevant across multiple Yanki experiences. Treating it as shared context creates opportunities to make location-dependent interactions more connected and consistent.</p>
+                        </li>
+                        <li class="reflect__item reveal">
+                            <h4 data-c="VAL-021">Designing a complex ecosystem requires balancing consistency and flexibility</h4>
+                            <p data-c="VAL-022">A common design language helps users recognize familiar patterns, while individual features still need layouts and interactions suited to their specific purpose.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="reflect-group">
+                    <div class="reflect-group__intro reveal">
+                        <h3 class="subsection__title" data-c="VAL-023">What I Would Validate Next</h3>
+                        <p data-c="VAL-024">As Yanki moves towards launch, I would validate the redesigned experience with users through usability testing, focusing on:</p>
+                    </div>
+                    <ul class="dash-list reveal" role="list">
+                        <li data-c="VAL-025">How easily users discover and access key tools and services.</li>
+                        <li data-c="VAL-026">Whether users understand the difference between AI Conversation and Human Assistant.</li>
+                        <li data-c="VAL-027">Whether actionable AI responses help users complete their intended next step.</li>
+                        <li data-c="VAL-028">Whether users can select, confirm and use their location across relevant experiences.</li>
+                        <li data-c="VAL-029">Whether the navigation remains understandable as users move between different features.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ============ CLOSING ============ -->
+            <section class="closing" id="closing" aria-labelledby="closing-title">
+                <h2 class="closing__title reveal" id="closing-title" data-c="END-001">Thank you for reading!</h2>
+                <a class="closing__top" href="#overview" data-chrome>
+                    <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12V2M2.5 6.5L7 2l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Back to top
+                </a>
+            </section>
+
+        </main>
+    </div>
 
     <script src="script.js"></script>
 </body>

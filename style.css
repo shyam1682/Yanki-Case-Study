@@ -1298,7 +1298,9 @@ svg.icon {
   background: var(--surface);
   text-align: center;
 }
-.eco__core .ph { width: 88px; }
+.eco__logo { width: 60px; aspect-ratio: 73 / 66; overflow: hidden; }
+/* logo.svg is mark + wordmark (73 x 91); show the mark only, "Yanki" stays as live text below */
+.eco__logo img { width: 100%; height: auto; }
 .eco__name {
   margin-top: var(--s-2);
   color: var(--accent);
@@ -1372,19 +1374,68 @@ svg.icon {
 .feature__shots > .shot { width: 100%; max-width: 290px; }
 
 /* P9 · Annotated screen ---------------------------------------------------- */
+/* Each note points at a measured region of the screen (taken from the source):
+   --y1/--y2 = region top/bottom and --lt = where its leader line meets the bracket,
+   all in the screenshot's own pixels; --H = screenshot height. */
+.walk { container-type: inline-size; }
 .annot {
-  --screen-w: min(300px, 100%);
+  --gut: 44px;
+  --sw: min(240px, 100cqi - 2 * var(--gut) - 8px);
   display: grid;
   gap: var(--s-6);
   grid-template-columns: minmax(0, 1fr);
 }
-.annot .annot__screen { justify-self: center; width: min(62vw, 270px); }
+.annot__notes { display: contents; }
+.annot__stage {
+  position: relative;
+  justify-self: center;
+  width: calc(var(--sw) + 2 * var(--gut));
+  padding-inline: var(--gut);
+  order: 0;
+}
+.annot__stage .shot,
+.annot__stage .ph { width: 100%; max-width: none; }
+
+/* Brackets and badges drawn on the screen */
+.mk { position: absolute; top: 0; bottom: 0; width: var(--gut); pointer-events: none; }
+.mk--left { left: 0; }
+.mk--right { right: 0; }
+.mk b {
+  position: absolute;
+  top: calc(var(--y1) / var(--H) * 100%);
+  height: calc((var(--y2) - var(--y1)) / var(--H) * 100%);
+  width: 9px;
+  border: 1.5px solid var(--ink);
+  opacity: 0.7;
+}
+.mk--left b { left: 31px; border-right: 0; border-radius: 4px 0 0 4px; }
+.mk--right b { right: 31px; border-left: 0; border-radius: 0 4px 4px 0; }
+.mk i {
+  position: absolute;
+  top: calc(var(--lt) / var(--H) * 100%);
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-style: normal;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.mk--left i { left: 0; }
+.mk--right i { right: 0; }
+
 .annot__item {
   display: grid;
   grid-template-columns: 34px minmax(0, 1fr);
   column-gap: var(--s-4);
   row-gap: var(--s-1);
   align-content: start;
+  order: var(--n, 0);
 }
 .annot__item .badge { grid-row: 1 / span 2; }
 .annot__title {
@@ -1400,60 +1451,69 @@ svg.icon {
   line-height: 1.55;
 }
 
-@media (min-width: 640px) and (max-width: 1023px) {
+/* Tablet: screen beside a numbered list */
+@container (min-width: 560px) {
   .annot {
-    grid-template-columns: 250px minmax(0, 1fr);
-    column-gap: var(--s-8);
+    --sw: 210px;
+    grid-template-columns: calc(var(--sw) + 2 * var(--gut)) minmax(0, 1fr);
+    column-gap: var(--s-7);
     row-gap: var(--s-6);
     align-items: start;
   }
-  .annot .annot__screen {
-    grid-column: 1;
-    grid-row: 1 / span var(--rows, 1);
-    width: 100%;
-    position: sticky;
-    top: calc(var(--header-h) + var(--s-5));
-  }
-  .annot--single { align-items: center; }
-  .annot--single .annot__screen { position: static; grid-row: 1 / span 2; }
+  .annot__stage { grid-column: 1; grid-row: 1 / span var(--rows, 1); justify-self: start; }
   .annot__item { grid-column: 2; }
+  .annot--single { align-items: center; }
 }
 
-@media (min-width: 1024px) {
+/* Wide: notes either side, leader lines run to the brackets */
+@container (min-width: 880px) {
   .annot {
-    --gap: clamp(40px, 4vw, 64px);
-    grid-template-columns: minmax(0, 1fr) 300px minmax(0, 1fr);
-    grid-template-rows: repeat(var(--rows, 1), auto);
-    column-gap: var(--gap);
-    row-gap: var(--s-4);
+    --sw: clamp(300px, 38cqi, 360px);
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 0;
+    align-items: stretch;
   }
-  .annot .annot__screen {
-    grid-column: 2;
-    grid-row: 1 / -1;
-    width: 100%;
-  }
-  .annot__item {
+  .annot__stage { grid-column: 2; grid-row: 1; justify-self: center; }
+  .annot__notes {
+    display: block;
+    grid-column: 1 / -1;
+    grid-row: 1;
     position: relative;
-    grid-row: var(--row, 1);
+    pointer-events: none;
+  }
+  .mk i { display: none; }
+  .annot__item {
+    position: absolute;
+    top: calc(var(--lt) / var(--H) * 100% - 17px);
     grid-template-columns: minmax(0, 1fr);
     row-gap: var(--s-2);
+    width: calc((100% - var(--sw) - 2 * var(--gut)) / 2);
+    pointer-events: auto;
   }
   .annot__item .badge { grid-row: auto; }
-  .annot__title { font-size: 1.1875rem; }
-  .annot__text { grid-column: 1; }
-  .annot__item--left { grid-column: 1; justify-items: end; text-align: right; }
-  .annot__item--right { grid-column: 3; justify-items: start; text-align: left; }
-  /* Dashed leader lines from the badge towards the screen */
+  .annot__title { font-size: 1.125rem; align-self: auto; }
+  .annot__text { grid-column: 1; font-size: 0.875rem; line-height: 1.5; }
+  .annot__item--left { left: 0; padding-right: var(--s-4); justify-items: end; text-align: right; }
+  .annot__item--right { right: 0; padding-left: var(--s-4); justify-items: start; text-align: left; }
   .annot__item::after {
     content: "";
     position: absolute;
     top: 17px;
-    border-top: 1px dashed var(--accent);
-    opacity: 0.55;
+    width: 46px;
+    border-top: 1px dashed var(--ink);
+    opacity: 0.5;
   }
-  .annot__item--left::after { right: calc(-1 * var(--gap) + 4px); width: calc(var(--gap) - 4px); }
-  .annot__item--right::after { left: calc(-1 * var(--gap) + 4px); width: calc(var(--gap) - 4px); }
-  .annot--single .annot__item { align-self: center; }
+  .annot__item--left::after { right: -30px; }
+  .annot__item--right::after { left: -30px; }
+  /* Note that sits above its badge (target near the bottom of the screen) */
+  .annot__item--up { top: auto; bottom: calc((1 - var(--lt) / var(--H)) * 100% - 17px); display: flex; flex-direction: column; }
+  .annot__item--up.annot__item--left { align-items: flex-end; }
+  .annot__item--up.annot__item--right { align-items: flex-start; }
+  .annot__item--up .annot__title { order: 1; }
+  .annot__item--up .annot__text { order: 2; }
+  .annot__item--up .badge { order: 3; }
+  .annot__item--up::after { top: auto; bottom: 17px; }
 }
 
 /* P10 · Feature gallery ----------------------------------------------------- */
@@ -1536,7 +1596,7 @@ svg.icon {
 /* 8. Image placeholders & screens ------------------------------------------ */
 /* Final screenshots: <figure class="shot"><img ...></figure> */
 .shot { container-type: inline-size; }
-figure.shot--hero img { border-radius: 0; box-shadow: none; background: none; mix-blend-mode: multiply; }
+figure.shot--hero img { border-radius: 0; box-shadow: none; background: none; }
 .annot__screen.shot img, .feature__shots > .shot img { background: #000; }
 .shot img {
   width: 100%;

@@ -89,6 +89,22 @@
 
   onScroll();
 
+  /* Horizontally scrollable tables: hint + edge fade only when needed ----- */
+  document.querySelectorAll('[data-scroll-frame]').forEach((frame) => {
+    const scroller = frame.querySelector('[data-scroller]');
+    const hint = frame.parentElement.querySelector('.scroll-hint');
+    if (!scroller) return;
+    const update = () => {
+      const scrollable = scroller.scrollWidth > scroller.clientWidth + 2;
+      frame.classList.toggle('is-scrollable', scrollable);
+      frame.classList.toggle('at-end', scroller.scrollLeft + scroller.clientWidth >= scroller.scrollWidth - 2);
+      if (hint) hint.hidden = !scrollable;
+    };
+    scroller.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
   /* Contents sheet (below 1280px) ---------------------------------------- */
   const toc = document.getElementById('toc');
   const openBtn = document.querySelector('[data-toc-open]');

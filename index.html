@@ -20,6 +20,23 @@
 </head>
 <body>
 
+    <!-- Line icons used by the "How Ai Connects the Ecosystem" diagram -->
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 20V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v15M8 20V8a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12M14.6 6.6l2.9-.8a1 1 0 0 1 1.2.7l3 11.6a1 1 0 0 1-.7 1.2l-2.9.8a1 1 0 0 1-1.2-.7l-3-11.6a1 1 0 0 1 .7-1.2zM3 20h10"/></symbol>
+        <symbol id="i-directory" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7.5 17.5a4.5 4.5 0 0 1 9 0"/></symbol>
+        <symbol id="i-rabbi" viewBox="0 0 24 24"><path d="M6.5 8h11M8.5 8l.8-4h5.4l.8 4"/><circle cx="12" cy="12.5" r="3"/><path d="M6 21a6 6 0 0 1 12 0"/></symbol>
+        <symbol id="i-partners" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14a5 5 0 0 1 4.5 5"/></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+        <symbol id="i-stream" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10.5 8.2v4.6l4-2.3z"/><path d="M8 20.5h8"/></symbol>
+        <symbol id="i-answers" viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V5a1 1 0 0 1 1-1z"/></symbol>
+        <symbol id="i-events" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+        <symbol id="i-guidance" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+        <symbol id="i-learning" viewBox="0 0 24 24"><path d="M12 7.5V20M3 5h5.5A3.5 3.5 0 0 1 12 8.5 3.5 3.5 0 0 1 15.5 5H21v13h-5.5a3.5 3.5 0 0 0-3.5 2 3.5 3.5 0 0 0-3.5-2H3z"/></symbol>
+        <symbol id="i-services" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9M4 9h16v1.5a2.7 2.7 0 0 1-5.3 0 2.7 2.7 0 0 1-5.4 0 2.7 2.7 0 0 1-5.3 0zM5 12.5V20h14v-7.5M10 20v-4h4v4"/></symbol>
+        <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    </svg>
+
     <a class="skip-link" href="#content">Skip to content</a>
 
     <div class="progress" aria-hidden="true"><span></span></div>
@@ -54,11 +71,11 @@
                 <li>
                     <a href="#core-experience">Designing the Core Experience</a>
                     <ol class="toc__sub">
-                        <li><a href="#home" data-parent="core-experience">01 Home</a></li>
-                        <li><a href="#ai" data-parent="core-experience">02 AI as an action layer</a></li>
-                        <li><a href="#tools-services" data-parent="core-experience">03 Tools &amp; Services</a></li>
-                        <li><a href="#location" data-parent="core-experience">04 Contextualizing</a></li>
-                        <li><a href="#personal-assistant" data-parent="core-experience">05 Personal Assistant</a></li>
+                        <li><a href="#home">01 Home</a></li>
+                        <li><a href="#ai">02 AI as an action layer</a></li>
+                        <li><a href="#tools-services">03 Tools &amp; Services</a></li>
+                        <li><a href="#location">04 Contextualizing</a></li>
+                        <li><a href="#personal-assistant">05 Personal Assistant</a></li>
                     </ol>
                 </li>
                 <li><a href="#validation">Validation &amp; Learnings</a></li>
@@ -127,10 +144,21 @@
                 </div>
 
                 <h4 class="lead-in reveal" data-c="CHAL-006">so the clear steps were ...</h4>
-                <div class="pending" data-chrome>Stage 3 · Flow strip · CHAL-007</div>
+                <p class="flow flow--panel flow--stack reveal" data-c="CHAL-007"><span class="flow__step">Existing product</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Understand problems</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Identify opportunities</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Rethink experience</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Introduce new capabilities</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Establish scalable patterns</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">Implement.</span></p>
 
                 <h4 class="lead-in reveal" data-c="CHAL-008">and the work involved...</h4>
-                <div class="pending" data-chrome>Stage 3 · Chip grid · CHAL-009 – CHAL-018</div>
+                <ul class="chips reveal" role="list">
+                    <li class="chip-card" data-c="CHAL-009">Understanding user needs</li>
+                    <li class="chip-card" data-c="CHAL-010">Enhancing AI interactions</li>
+                    <li class="chip-card" data-c="CHAL-011">Designing for personalization</li>
+                    <li class="chip-card" data-c="CHAL-012">Re-thinking the product experience</li>
+                    <li class="chip-card" data-c="CHAL-013">Creating a scalable information architecture</li>
+                    <li class="chip-card" data-c="CHAL-014">Balancing innovation with constraints</li>
+                    <li class="chip-card" data-c="CHAL-015">Modernizing interaction patterns</li>
+                    <li class="chip-card" data-c="CHAL-016">Designing new experiences</li>
+                    <li class="chip-card" data-c="CHAL-017">Building consistency</li>
+                    <li class="chip-card" data-c="CHAL-018">Improving discoverability</li>
+                </ul>
             </section>
 
             <!-- ============ THE OPPORTUNITY ============ -->
@@ -144,8 +172,38 @@
                     <p data-c="OPP-003">The existing product had strong capabilities, but its growth created opportunities to make the experience more intuitive, consistent, and useful. The work therefore expanded beyond visual redesign into improving how users discover, understand, and interact with the ecosystem.</p>
                 </div>
 
-                <div class="pending" data-chrome>Stage 3 · Data table · OPP-004 – OPP-012</div>
-                <div class="pending" data-chrome>Stage 3 · Comparison “The Shift...” · OPP-013 – OPP-017</div>
+                <div class="table-wrap reveal">
+                    <table class="table">
+                        <thead>
+                            <tr data-c="OPP-004"><th scope="col">Opportunities in the Existing Experience</th><th scope="col">How the UX Work Evolved</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr data-c="OPP-005"><td>Growing number of features</td><td>Create a clearer product structure</td></tr>
+                            <tr data-c="OPP-006"><td>Fragmented journeys</td><td>Establish consistent interaction patterns</td></tr>
+                            <tr data-c="OPP-007"><td>Difficult-to-discover capabilities</td><td>Improve contextual discovery</td></tr>
+                            <tr data-c="OPP-008"><td>Reactive AI interactions</td><td>Make AI more proactive and useful</td></tr>
+                            <tr data-c="OPP-009"><td>Generic home experience</td><td>Introduce personalized discovery</td></tr>
+                            <tr data-c="OPP-010"><td>Multiple service categories</td><td>Build a scalable information architecture</td></tr>
+                            <tr data-c="OPP-011"><td>Inconsistent UI patterns</td><td>Modernize and establish reusable patterns</td></tr>
+                            <tr data-c="OPP-012"><td>New capabilities being introduced</td><td>Design them as part of the ecosystem, not isolated features</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="compare reveal">
+                    <h4 class="subsection__title" data-c="OPP-013">The Shift...</h4>
+                    <div class="compare__grid">
+                        <div class="compare__side compare__side--muted">
+                            <p class="tag tag--challenge" data-c="OPP-014">From</p>
+                            <p class="compare__text" data-c="OPP-015">A collection of powerful features users had to navigate.</p>
+                        </div>
+                        <div class="compare__connector" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+                        <div class="compare__side compare__side--positive">
+                            <p class="tag tag--arch" data-c="OPP-016">To</p>
+                            <p class="compare__text" data-c="OPP-017">A connected ecosystem that helps users discover, ask, act, and return with less effort.</p>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <!-- ============ RESEARCH ============ -->
@@ -165,8 +223,42 @@
                     </blockquote>
                 </div>
 
-                <div class="pending" data-chrome>Stage 3 · Insight notes · RES-006 – RES-011</div>
-                <div class="pending" data-chrome>Stage 3 · Competitor matrix · RES-012 – RES-025</div>
+                <ul class="notes reveal" role="list">
+                    <li class="note" data-c="RES-006">Users needed clearer paths to value</li>
+                    <li class="note" data-c="RES-007">The growing feature set needed stronger organization</li>
+                    <li class="note" data-c="RES-008">AI needed to become more useful beyond a single chat</li>
+                    <li class="note" data-c="RES-009">Frequently used tools needed to be easier to discover</li>
+                    <li class="note" data-c="RES-010">Different experiences needed a more consistent interaction model</li>
+                    <li class="note" data-c="RES-011">Personalization could turn Home into a more useful discovery surface</li>
+                </ul>
+
+                <div class="matrix-block reveal">
+                    <p class="scroll-hint" data-chrome hidden>Scroll sideways to compare <span aria-hidden="true">→</span></p>
+                    <div class="matrix-frame" data-scroll-frame>
+                    <div class="matrix-scroll" data-scroller tabindex="0" role="region" aria-label="Competitive comparison table">
+                        <table class="matrix">
+                            <thead>
+                                <tr data-c="RES-012"><th scope="col">Feature</th><th scope="col">Sefaria</th><th scope="col">MyZmanim</th><th scope="col">GoDaven</th><th scope="col">KosherGPS</th><th scope="col">TorahAnytime</th><th scope="col">WhatsApp Groups / News Sites</th><th scope="col" class="is-yanki">YankiAI</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr data-c="RES-013"><th scope="row">Centralized Platform</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td></tr>
+                                <tr data-c="RES-014"><th scope="row">Prayer Times (Zmanim)</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Integrated)</span></td></tr>
+                                <tr data-c="RES-015"><th scope="row">Minyan Finder</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Location-aware)</span></td></tr>
+                                <tr data-c="RES-016"><th scope="row">Torah Study / AI Library</th><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Sefaria + AI)</span></td></tr>
+                                <tr data-c="RES-017"><th scope="row">Ask a Rabbi (Live/AI)</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Human + AI)</span></td></tr>
+                                <tr data-c="RES-018"><th scope="row">Kosher Food Directory</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(+ YankiEats)</span></td></tr>
+                                <tr data-c="RES-019"><th scope="row">Jewish Travel</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Travel Form)</span></td></tr>
+                                <tr data-c="RES-020"><th scope="row">Streaming / Torah Videos</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(TuTorah.tv)</span></td></tr>
+                                <tr data-c="RES-021"><th scope="row">Marketplaze for Judaica</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Yanki Market)</span></td></tr>
+                                <tr data-c="RES-022"><th scope="row">Custom AI Assistant</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Mitzvah AI)</span></td></tr>
+                                <tr data-c="RES-023"><th scope="row">Multilingual Support</th><td><span class="mark-text">Limited</span></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(4 Languages)</span></td></tr>
+                                <tr data-c="RES-024"><th scope="row">Community Features</th><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--no" role="img" aria-label="No">✗</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(but fragmented)</span></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Safe Platform)</span></td></tr>
+                                <tr data-c="RES-025"><th scope="row">Mobile Availability</th><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td><i class="mark mark--yes" role="img" aria-label="Yes">✓</i></td><td class="is-yanki"><i class="mark mark--yes" role="img" aria-label="Yes">✓</i> <span class="mark-note">(Fully Responsive)</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    </div>
+                </div>
             </section>
 
             <!-- ============ INFORMATION ARCHITECTURE ============ -->
@@ -176,22 +268,122 @@
                     <h3 class="headline" data-c="IA-002">From a growing set of features to one understandable product system</h3>
                 </header>
 
-                <div class="pending" data-chrome>Stage 3 · Tagged callout “The Strategic Shift” · IA-003 – IA-004</div>
-                <div class="pending" data-chrome>Stage 3 · Before / After comparison · IA-005 – IA-024</div>
+                <div class="statement reveal">
+                    <p class="tag tag--arch" data-c="IA-003">The Strategic Shift</p>
+                    <p class="statement__text" data-c="IA-004">As YankiAi expanded, the challenge was no longer how to add more features, but how to make the growing ecosystem feel understandable and connected, clear and easy to navigate.</p>
+                </div>
+
+                <div class="compare compare--ia reveal">
+                    <div class="compare__grid">
+                        <div class="compare__side compare__side--muted">
+                            <p class="kicker" data-c="IA-005">before</p>
+                            <h4 class="compare__heading" data-c="IA-006">Feature-led Discovery</h4>
+                            <p class="compare__desc" data-c="IA-007">Growing capabilities compete for space</p>
+                            <ul class="pills" role="list">
+                                <li class="pill" data-c="IA-008">AI Chat</li>
+                                <li class="pill" data-c="IA-009">YankiEats</li>
+                                <li class="pill" data-c="IA-010">Marketplace</li>
+                                <li class="pill" data-c="IA-011">Siddur</li>
+                                <li class="pill" data-c="IA-012">Assistant</li>
+                                <li class="pill" data-c="IA-013">Travel</li>
+                                <li class="pill" data-c="IA-014">Music</li>
+                                <li class="pill" data-c="IA-015">Community</li>
+                            </ul>
+                        </div>
+                        <div class="compare__connector" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+                        <div class="compare__side compare__side--positive">
+                            <p class="kicker" data-c="IA-016">AFTER</p>
+                            <h4 class="compare__heading" data-c="IA-017">Intent-led Destinations</h4>
+                            <p class="compare__desc" data-c="IA-018">A clear product model, creating confidence</p>
+                            <ul class="pills" role="list">
+                                <li class="pill pill--dest" style="--dest: var(--dest-home)" data-c="IA-019">Home</li>
+                                <li class="pill pill--dest" style="--dest: var(--dest-ask)" data-c="IA-020">Ask AI</li>
+                                <li class="pill pill--dest" style="--dest: var(--dest-services)" data-c="IA-021">Services</li>
+                                <li class="pill pill--dest" style="--dest: var(--dest-pa)" data-c="IA-022">Personal Assistant</li>
+                                <li class="pill pill--dest" style="--dest: var(--dest-account)" data-c="IA-023">Account</li>
+                            </ul>
+                            <p class="compare__foot" data-c="IA-024">Consistent entry points, with room to scale</p>
+                        </div>
+                    </div>
+                </div>
 
                 <div class="subsection">
                     <h3 class="subsection__title reveal" data-c="IA-025">The New Product Model</h3>
                     <div class="prose reveal">
                         <p data-c="IA-026">The primary destinations make the whole product legible at a glance.</p>
                     </div>
-                    <div class="pending" data-chrome>Stage 3 · IA diagram, 5 destination cards · IA-027 – IA-050</div>
+                    <ul class="model reveal" role="list">
+                        <li class="node-card" style="--dest: var(--dest-home)">
+                            <h4 class="node-card__title" data-c="IA-027">Home</h4>
+                            <ul class="node-card__list" role="list">
+                                <li data-c="IA-028">Discovery</li>
+                                <li data-c="IA-029">Personalisation</li>
+                                <li data-c="IA-030">Shortcuts</li>
+                                <li data-c="IA-031">Notification</li>
+                                <li data-c="IA-032">Location</li>
+                            </ul>
+                        </li>
+                        <li class="node-card" style="--dest: var(--dest-ask)">
+                            <h4 class="node-card__title" data-c="IA-033">Ask Yanki</h4>
+                            <ul class="node-card__list" role="list">
+                                <li data-c="IA-034">AI conversations</li>
+                                <li data-c="IA-035">Prompts</li>
+                                <li data-c="IA-036">Source selection</li>
+                                <li data-c="IA-037">AI capabilities</li>
+                            </ul>
+                        </li>
+                        <li class="node-card" style="--dest: var(--dest-pa)">
+                            <h4 class="node-card__title" data-c="IA-038">Personal Assistant</h4>
+                            <ul class="node-card__list" role="list">
+                                <li data-c="IA-039">Human assistance</li>
+                                <li data-c="IA-040">PA conversations</li>
+                            </ul>
+                        </li>
+                        <li class="node-card" style="--dest: var(--dest-services)">
+                            <h4 class="node-card__title" data-c="IA-041">Services</h4>
+                            <ul class="node-card__list" role="list">
+                                <li data-c="IA-042">Commerce</li>
+                                <li data-c="IA-043">Community</li>
+                                <li data-c="IA-044">Lifestyle</li>
+                                <li data-c="IA-045">Core Jewish experiences</li>
+                            </ul>
+                        </li>
+                        <li class="node-card" style="--dest: var(--dest-account)">
+                            <h4 class="node-card__title" data-c="IA-046">Account</h4>
+                            <ul class="node-card__list" role="list">
+                                <li data-c="IA-047">Settings</li>
+                                <li data-c="IA-048">Subscription</li>
+                                <li data-c="IA-049">Memory</li>
+                                <li data-c="IA-050">Preferences</li>
+                            </ul>
+                        </li>
+                    </ul>
                 </div>
 
                 <div class="subsection">
                     <h3 class="subsection__title reveal" data-c="IA-051">Services as a Scalable Hub</h3>
                     <div class="split reveal">
                         <div class="split__main">
-                            <div class="pending" data-chrome>Stage 3 · IA tree, Services hub · IA-052 – IA-063</div>
+                            <div class="tree" style="--dest: var(--dest-services)">
+                                <h4 class="node-card__title" data-c="IA-052">Services</h4>
+                                <ul class="tree__list" role="list">
+                                    <li data-c="IA-053">YankiShop</li>
+                                    <li class="tree__branch">
+                                        <span data-c="IA-054">YankiEats</span>
+                                        <ul class="tree__list tree__list--sub" role="list">
+                                            <li data-c="IA-055">Groceries</li>
+                                            <li data-c="IA-056">Restaurants</li>
+                                            <li data-c="IA-057">Wines</li>
+                                            <li data-c="IA-058">Spirits</li>
+                                        </ul>
+                                    </li>
+                                    <li data-c="IA-059">Community</li>
+                                    <li data-c="IA-060">YankiDrive</li>
+                                    <li data-c="IA-061">YankiTravel</li>
+                                    <li data-c="IA-062">Siddur</li>
+                                    <li data-c="IA-063">Music</li>
+                                </ul>
+                            </div>
                         </div>
                         <blockquote class="split__aside pullquote">
                             <p data-c="IA-064">Instead of exposing every capability at the primary navigation level, Services became a scalable hub for experiences users intentionally choose to explore.</p>
@@ -203,7 +395,47 @@
                     <h3 class="subsection__title reveal" data-c="IA-065">Utilities vs. Services</h3>
                     <div class="split reveal">
                         <div class="split__main">
-                            <div class="pending" data-chrome>Stage 3 · IA diagram, Home + Ask Yanki → Everyday Utilities · IA-066 – IA-088</div>
+                            <div class="util">
+                                <div class="util__sources">
+                                    <div class="node-card" style="--dest: var(--dest-home)">
+                                        <h4 class="node-card__title" data-c="IA-066">Home</h4>
+                                        <ul class="node-card__list" role="list">
+                                            <li data-c="IA-067">Discovery</li>
+                                            <li data-c="IA-068">Personalisation</li>
+                                            <li class="is-linked" data-c="IA-069">Shortcuts</li>
+                                            <li data-c="IA-070">Notification</li>
+                                            <li data-c="IA-071">Location</li>
+                                        </ul>
+                                    </div>
+                                    <div class="node-card" style="--dest: var(--dest-ask)">
+                                        <h4 class="node-card__title" data-c="IA-072">Ask Yanki</h4>
+                                        <ul class="node-card__list" role="list">
+                                            <li class="is-linked" data-c="IA-073">AI conversations</li>
+                                            <li class="is-linked" data-c="IA-074">Prompts</li>
+                                            <li class="is-linked" data-c="IA-075">Source selection</li>
+                                            <li data-c="IA-076">AI capabilities</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="util__connector" aria-hidden="true"></div>
+                                <div class="node-card node-card--wide">
+                                    <h4 class="node-card__title" data-c="IA-077">Everyday Utilities</h4>
+                                    <ul class="node-card__list node-card__list--cols" role="list">
+                                        <li data-c="IA-078">Mitzvah Time</li>
+                                        <li data-c="IA-079">Is It Kosher</li>
+                                        <li data-c="IA-080">Directory</li>
+                                        <li data-c="IA-081">Ask a Rabbi</li>
+                                        <li data-c="IA-082">MyZmanim</li>
+                                        <li data-c="IA-083">Mikvah</li>
+                                        <li data-c="IA-084">GoDevan</li>
+                                        <li data-c="IA-085">Global Hatzalah</li>
+                                        <li data-c="IA-086">Chaverim Assist</li>
+                                        <li data-c="IA-087">TorahAnytime</li>
+                                        <li data-c="IA-088">Video</li>
+                                    </ul>
+                                </div>
+                                <p class="util__legend" data-chrome><span class="util__legend-dot" aria-hidden="true"></span>Highlighted items lead to Everyday Utilities</p>
+                            </div>
                         </div>
                         <blockquote class="split__aside pullquote">
                             <p data-c="IA-089">Utilities were treated as capabilities rather than destinations, available through Home shortcuts and relevant AI conversation sources without increasing navigation complexity.</p>
@@ -216,13 +448,86 @@
                     <div class="split reveal">
                         <div class="split__main prose">
                             <p data-c="IA-091">YankiAi contains a large ecosystem of AI capabilities, Jewish utilities, commerce, content, and assistance. Putting everything into navigation would create another layer of complexity.</p>
-                            <div class="pending" data-chrome>Stage 3 · Flow strip · IA-092</div>
+                            <p class="flow flow--panel flow--stack" data-c="IA-092"><span class="flow__step">One capability</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">multiple relevant entry points</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">one consistent destination</span></p>
                         </div>
                         <blockquote class="split__aside pullquote">
                             <p data-c="IA-093">I designed multiple contextual entry points so the same capability could surface based on what the user is trying to accomplish.</p>
                         </blockquote>
                     </div>
-                    <div class="pending" data-chrome>Stage 3 · 4 contextual access cards · IA-094 – IA-134</div>
+
+                    <div class="ctx reveal">
+                        <article class="ctx__card">
+                            <div class="ctx__body">
+                                <p class="kicker" data-c="IA-094">Discover</p>
+                                <h4 class="ctx__title" data-c="IA-095">Home</h4>
+                                <p data-c="IA-096">Home acts as the personalized discovery layer.</p>
+                                <ul class="dash-list dash-list--compact" role="list">
+                                    <li data-c="IA-097">Frequently used tools</li>
+                                    <li data-c="IA-098">Personalized recommendations</li>
+                                    <li data-c="IA-099">Suggested prompts</li>
+                                    <li data-c="IA-100">Next relevant actions</li>
+                                    <li data-c="IA-101">Quick access to everyday utilities</li>
+                                </ul>
+                            </div>
+                            <div class="ctx__purpose">
+                                <p class="ctx__purpose-label" data-c="IA-102">Purpose</p>
+                                <p data-c="IA-103">Help users discover useful capabilities without needing to know where they live.</p>
+                            </div>
+                        </article>
+                        <article class="ctx__card">
+                            <div class="ctx__body">
+                                <p class="kicker" data-c="IA-104">Access in context</p>
+                                <h4 class="ctx__title" data-c="IA-105">Ask Yanki</h4>
+                                <p data-c="IA-106">AI conversations became another way to reach capabilities. Relevant tools can be selected as conversation sources, allowing users to access capabilities while already expressing an intent.</p>
+                                <p data-c="IA-107">For example:</p>
+                                <ul class="prompt-list" role="list">
+                                    <li data-c="IA-108">“What's the next mitzvah time?”</li>
+                                    <li data-c="IA-109">“Find a kosher restaurant nearby.”</li>
+                                    <li data-c="IA-110">“Help me plan a trip.”</li>
+                                </ul>
+                            </div>
+                            <div class="ctx__purpose">
+                                <p class="ctx__purpose-label" data-c="IA-111">Purpose</p>
+                                <p data-c="IA-112">Let users access functionality through natural intent instead of navigation.</p>
+                            </div>
+                        </article>
+                        <article class="ctx__card">
+                            <div class="ctx__body">
+                                <p class="kicker" data-c="IA-113">Explore</p>
+                                <h4 class="ctx__title" data-c="IA-114">Services</h4>
+                                <p data-c="IA-115">For users who know what they want, Services provides a predictable destination for the broader ecosystem.</p>
+                                <ul class="dash-list dash-list--compact dash-list--cols" role="list">
+                                    <li data-c="IA-116">YankiEats</li>
+                                    <li data-c="IA-117">YankiShop</li>
+                                    <li data-c="IA-118">Community</li>
+                                    <li data-c="IA-119">YankiDrive</li>
+                                    <li data-c="IA-120">YankiTravel</li>
+                                    <li data-c="IA-121">Siddur</li>
+                                    <li data-c="IA-122">Music</li>
+                                </ul>
+                                <p data-c="IA-123">YankiEats then branches into:</p>
+                                <p class="dot-string" data-c="IA-124">Groceries · Restaurants · Wines · Spirits</p>
+                            </div>
+                            <div class="ctx__purpose">
+                                <p class="ctx__purpose-label" data-c="IA-125">Purpose</p>
+                                <p data-c="IA-126">Provide structured access without overwhelming the primary navigation.</p>
+                            </div>
+                        </article>
+                        <article class="ctx__card">
+                            <div class="ctx__body">
+                                <p class="kicker" data-c="IA-127">Act</p>
+                                <h4 class="ctx__title" data-c="IA-128">Contextual utilities</h4>
+                                <p data-c="IA-129">Some capabilities don't need to become primary destinations.</p>
+                                <p data-c="IA-130">Instead, they appear where they are most useful:</p>
+                                <p class="dot-string" data-c="IA-131">Mitzvah Time · Is It Kosher · Directory · Ask a Rabbi · MyZmanim · Mikvah · GoDevan · Global Hatzalah · Chaverim Assist · TorahAnytime · Video</p>
+                                <p data-c="IA-132">These can surface through Home, AI conversations, or relevant flows.</p>
+                            </div>
+                            <div class="ctx__purpose">
+                                <p class="ctx__purpose-label" data-c="IA-133">Purpose</p>
+                                <p data-c="IA-134">Keep powerful utilities available without turning navigation into a catalogue.</p>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </section>
 
@@ -234,32 +539,452 @@
 
                 <article class="chapter" id="home" aria-labelledby="home-title" data-toc-label="01 Home">
                     <h3 class="chapter__title reveal" id="home-title" data-c="HOME-001"><span class="chapter__num">01</span> - Home as a personalized starting point</h3>
-                    <div class="pending" data-chrome>Stage 4 · Annotated screen, 7 annotations · HOME-002 – HOME-022</div>
+                    <div class="walk reveal">
+                        <div class="annot" style="--rows: 7">
+                            <figure class="annot__screen ph ph--phone" data-image-id="home-screen-annotated" style="--ar: 390/1818">
+                                <div class="ph__frame" data-chrome>
+                                    <span class="ph__id">home-screen-annotated</span>
+                                    <span class="ph__desc">Full-length Home screen: location, greeting, Next Mitzvah Time, Tools &amp; Services, Recommended for you, Recent Chats, Your Frequent tools, Quick Questions, Ask Yanki bar</span>
+                                </div>
+                            </figure>
+                            <div class="annot__item annot__item--left" style="--row: 1">
+                                <span class="badge" data-c="HOME-002">01</span>
+                                <h4 class="annot__title" data-c="HOME-003">Context First</h4>
+                                <p class="annot__text" data-c="HOME-004">Location and greeting establish the user's current context and create a sense of personal connection.</p>
+                            </div>
+                            <div class="annot__item annot__item--left" style="--row: 2">
+                                <span class="badge" data-c="HOME-005">02</span>
+                                <h4 class="annot__title" data-c="HOME-006">Time sensitive needs</h4>
+                                <p class="annot__text" data-c="HOME-007">Next Mitzvah Time brings the most important, time-sensitive information to the top.</p>
+                            </div>
+                            <div class="annot__item annot__item--right" style="--row: 3">
+                                <span class="badge" data-c="HOME-008">03</span>
+                                <h4 class="annot__title" data-c="HOME-009">Immediate Access</h4>
+                                <p class="annot__text" data-c="HOME-010">Tools &amp; Services provide one-tap access to the most important capabilities, reducing friction for everyday actions.</p>
+                            </div>
+                            <div class="annot__item annot__item--left" style="--row: 4">
+                                <span class="badge" data-c="HOME-011">04</span>
+                                <h4 class="annot__title" data-c="HOME-012">Personalized Discovery</h4>
+                                <p class="annot__text" data-c="HOME-013">Recommendations introduce relevant capabilities, content, and questions tailored to the user's interests and context.</p>
+                            </div>
+                            <div class="annot__item annot__item--left" style="--row: 5">
+                                <span class="badge" data-c="HOME-014">05</span>
+                                <h4 class="annot__title" data-c="HOME-015">Continuity</h4>
+                                <p class="annot__text" data-c="HOME-016">Recent Chats and Frequently used tools help users pick up where they left off and return to what they use most.</p>
+                            </div>
+                            <div class="annot__item annot__item--right" style="--row: 6">
+                                <span class="badge" data-c="HOME-017">06</span>
+                                <h4 class="annot__title" data-c="HOME-018">Contextual Suggestions</h4>
+                                <p class="annot__text" data-c="HOME-019">Helping users discover what to ask</p>
+                            </div>
+                            <div class="annot__item annot__item--left" style="--row: 7">
+                                <span class="badge" data-c="HOME-020">07</span>
+                                <h4 class="annot__title" data-c="HOME-021">Persistent AI Entry Point</h4>
+                                <p class="annot__text" data-c="HOME-022">Keeping assistance one tap away</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="chapter" id="ai" aria-labelledby="ai-title" data-toc-label="02 AI as an action layer">
                     <h3 class="chapter__title reveal" id="ai-title" data-c="AI-001"><span class="chapter__num">02</span> - AI as an action layer</h3>
-                    <div class="pending" data-chrome>Stage 4 · Annotated screen + feature gallery · AI-002 – AI-013</div>
-                    <div class="pending" data-chrome>Stage 3 · Ecosystem diagram “How Ai Connects the Ecosystem” · AI-014 – AI-031</div>
+                    <div class="walk reveal">
+                        <div class="annot annot--single" style="--rows: 1">
+                            <figure class="annot__screen ph ph--phone" data-image-id="ai-conversation-landing" style="--ar: 390/858">
+                                <div class="ph__frame" data-chrome>
+                                    <span class="ph__id">ai-conversation-landing</span>
+                                    <span class="ph__desc">“What Mitzvah can AI help you with?” landing with prompt carousel and input bar</span>
+                                </div>
+                            </figure>
+                            <div class="annot__item annot__item--left" style="--row: 1">
+                                <span class="badge" data-c="AI-002">01</span>
+                                <h4 class="annot__title" data-c="AI-003">AI Conversation Landing</h4>
+                                <p class="annot__text" data-c="AI-004">A clean, focused entry point that invites users to ask anything in their everyday life.</p>
+                            </div>
+                            <div class="annot__item annot__item--right" style="--row: 1">
+                                <span class="badge" data-c="AI-005">02</span>
+                                <h4 class="annot__title" data-c="AI-006">Prompt Suggestions</h4>
+                                <p class="annot__text" data-c="AI-007">Smart, contextual suggestions help users start quickly and explore possibilities. Prompts also gets changed based on the source selection.</p>
+                            </div>
+                        </div>
+
+                        <div class="features features--2">
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="AI-008">03</span>
+                                    <h4 class="feature__title" data-c="AI-009">Source Selection</h4>
+                                    <p class="feature__desc" data-c="AI-010">Users choose where Al gets answers from to ensure accuracy, relevance and trusted context.</p>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="ai-source-selection" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">ai-source-selection</span><span class="ph__desc">“Select source” bottom sheet</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="AI-011">04</span>
+                                    <h4 class="feature__title" data-c="AI-012">AI Conversationn</h4>
+                                    <p class="feature__desc" data-c="AI-013">Clear, structured answers with sources, key points and easy follow-ups.</p>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="ai-conversation-response" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">ai-conversation-response</span><span class="ph__desc">Structured AI answer to “Write a speech about siyum maseches”</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                        </div>
+
+                    <div class="eco">
+                        <h4 class="eco__title" data-c="AI-014">How Ai Connects the Ecosystem</h4>
+                        <div class="eco__grid">
+                            <ul class="eco__group" role="list">
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg><span data-c="AI-015">AI Library</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-directory"/></svg><span data-c="AI-016">Directory</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-rabbi"/></svg><span data-c="AI-017">Ask a Rabbi</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-partners"/></svg><span data-c="AI-018">Partners</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span data-c="AI-019">KosherNet</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-stream"/></svg><span data-c="AI-020">Streaming</span></li>
+                            </ul>
+                            <div class="eco__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+                            <div class="eco__core">
+                                <figure class="ph ph--mini" data-image-id="brand-yanki-mark" style="--ar: 1/1" title="Yanki logo mark (blue rosette)">
+                                    <div class="ph__frame" data-chrome>
+                                        <span class="ph__id">brand-yanki-mark</span>
+                                    </div>
+                                </figure>
+                                <p class="eco__name" data-c="AI-021">Yanki</p>
+                                <ul class="eco__steps" role="list">
+                                    <li data-c="AI-022">Understands intent</li>
+                                    <li data-c="AI-023">Chooses the best source</li>
+                                    <li data-c="AI-024">Delivers clear answers</li>
+                                    <li data-c="AI-025">Takes action</li>
+                                </ul>
+                            </div>
+                            <div class="eco__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+                            <ul class="eco__group" role="list">
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-answers"/></svg><span data-c="AI-026">Answers</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-events"/></svg><span data-c="AI-027">Events</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-guidance"/></svg><span data-c="AI-028">Guidance</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-learning"/></svg><span data-c="AI-029">Learning</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-services"/></svg><span data-c="AI-030">Services</span></li>
+                                <li class="eco__node"><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg><span data-c="AI-031">Tools</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    </div>
                 </article>
 
                 <article class="chapter" id="tools-services" aria-labelledby="svc-title" data-toc-label="03 Tools &amp; Services">
                     <h3 class="chapter__title reveal" id="svc-title" data-c="SVC-001"><span class="chapter__num">03</span> - Tools &amp; Services</h3>
-                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + flow · SVC-002 – SVC-010</div>
-                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 8 features · SVC-011 – SVC-058</div>
+                    <div class="brief reveal">
+                        <div class="challenge">
+                            <p class="tag tag--challenge" data-c="SVC-002">The challenge</p>
+                            <p class="challenge__lead" data-c="SVC-003">YankiAi brings together a wide range of experiences, from food and shopping to community, music, travel, transportation, and everyday Jewish tools, but they needed to feel like one connected ecosystem rather than a collection of separate destinations.</p>
+                            <p class="challenge__label" data-c="SVC-004">Pain points:</p>
+                            <ul class="dash-list dash-list--cols" role="list">
+                                <li data-c="SVC-005">Fragmented service discovery</li>
+                                <li data-c="SVC-006">Too many disconnected entry points</li>
+                                <li data-c="SVC-007">Inconsistent experience patterns</li>
+                                <li data-c="SVC-008">Limited continuity between services</li>
+                            </ul>
+                        </div>
+                        <div class="arch">
+                            <p class="tag tag--arch" data-c="SVC-009">New service architecture</p>
+                            <p class="flow flow--caps" data-c="SVC-010"><span class="flow__step">DISCOVER</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">ACCESS</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">USE</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">RETURN</span></p>
+                        </div>
+                    </div>
+                    <div class="walk reveal">
+                        <div class="features features--3">
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-011">01</span>
+                                    <h4 class="feature__title" data-c="SVC-012">Source Selection</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-013">Single entry point</li>
+                                        <li data-c="SVC-014">Clear service categories</li>
+                                        <li data-c="SVC-015">Reduced navigation overhead</li>
+                                        <li data-c="SVC-016">Consistent visual language</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-tools-hub" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-tools-hub</span><span class="ph__desc">Tools &amp; Services hub: YankiEats, YankiShop, Community, Music, Siddur, YankiDrive, YankiTravel</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-017">02</span>
+                                    <h4 class="feature__title" data-c="SVC-018">Service Discovery</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-019">Clear separation of food &amp; drink</li>
+                                        <li data-c="SVC-020">Category-based browsing</li>
+                                        <li data-c="SVC-021">Faster path to ordering</li>
+                                        <li data-c="SVC-022">Consistent service experience</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-yankieats" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankieats</span><span class="ph__desc">YankiEats: Order Food and Order Drinks</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-023">03</span>
+                                    <h4 class="feature__title" data-c="SVC-024">Commerce Discovery</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-025">Search-led product discovery</li>
+                                        <li data-c="SVC-026">Clear category hierarchy</li>
+                                        <li data-c="SVC-027">Curated collections for exploration</li>
+                                        <li data-c="SVC-028">Simplified path to purchase</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-yankishop" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankishop</span><span class="ph__desc">YankiShop: search, popular categories, featured collections</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-029">04</span>
+                                    <h4 class="feature__title" data-c="SVC-030">Community</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-031">Unified feed for posts &amp; events</li>
+                                        <li data-c="SVC-032">Quick content filtering</li>
+                                        <li data-c="SVC-033">Clear separation of user interests</li>
+                                        <li data-c="SVC-034">Easy participation through My Activity</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-community-feed" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-community-feed</span><span class="ph__desc">Community feed (All / Posts / Events) with event cards</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-035">05</span>
+                                    <h4 class="feature__title" data-c="SVC-036">Music</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-037">Search-led music discovery</li>
+                                        <li data-c="SVC-038">Scannable song &amp; artist listings</li>
+                                        <li data-c="SVC-039">Persistent playback controls</li>
+                                        <li data-c="SVC-040">Seamless browsing while listening</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-music" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-music</span><span class="ph__desc">Music: search, song list, mini player</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-041">06</span>
+                                    <h4 class="feature__title" data-c="SVC-042">Siddur</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="SVC-043">Clear prayer category selection</li>
+                                        <li data-c="SVC-044">Support for different prayer traditions</li>
+                                        <li data-c="SVC-045">Hebrew &amp; transliterated labels</li>
+                                        <li data-c="SVC-046">Focused reading experience</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="services-siddur" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-siddur</span><span class="ph__desc">Siddur: prayer categories (Ashkenaz, Sefard, Sefardic/Edot Mizrach, Ari)</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature feature--wide">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-047">07</span>
+                                    <h4 class="feature__title" data-c="SVC-048">YankiDrive</h4>
+                                    <ul class="dash-list dash-list--compact dash-list--cols" role="list">
+                                        <li data-c="SVC-049">One place for multiple ride options</li>
+                                        <li data-c="SVC-050">Clear separation of provider types</li>
+                                        <li data-c="SVC-051">Guided ride-request flow</li>
+                                        <li data-c="SVC-052">Flexible scheduling based on user needs</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots shots--multi" tabindex="0" role="region" aria-label="YankiDrive screens">
+                                    <figure class="ph ph--phone" data-image-id="services-yankidrive-overview" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankidrive-overview</span><span class="ph__desc">YankiDrive intro: ride-share, local taxi, community drivers</span></div>
+                                    </figure>
+                                    <figure class="ph ph--phone" data-image-id="services-yankidrive-schedule" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankidrive-schedule</span><span class="ph__desc">“Schedule a Ride” form</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature feature--wide">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="SVC-053">08</span>
+                                    <h4 class="feature__title" data-c="SVC-054">YankiTravel</h4>
+                                    <ul class="dash-list dash-list--compact dash-list--cols" role="list">
+                                        <li data-c="SVC-055">Personalized travel planning</li>
+                                        <li data-c="SVC-056">Step-by-step guided experience</li>
+                                        <li data-c="SVC-057">Preference-driven recommendations</li>
+                                        <li data-c="SVC-058">Kosher requirements integrated into planning</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots shots--multi" tabindex="0" role="region" aria-label="YankiTravel screens">
+                                    <figure class="ph ph--phone" data-image-id="services-yankitravel-overview" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankitravel-overview</span><span class="ph__desc">YankiTravel intro and “Plan My Trip”</span></div>
+                                    </figure>
+                                    <figure class="ph ph--phone" data-image-id="services-yankitravel-kosher-step" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">services-yankitravel-kosher-step</span><span class="ph__desc">Step 2 of 8: Kosher Dietary Requirements</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="chapter" id="location" aria-labelledby="loc-title" data-toc-label="04 Contextualizing the Experience">
                     <h3 class="chapter__title reveal" id="loc-title" data-c="LOC-001"><span class="chapter__num">04</span> - Contextualizing the Experience</h3>
-                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + flow · LOC-002 – LOC-011</div>
-                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 3 features · LOC-012 – LOC-023</div>
+                    <div class="brief reveal">
+                        <div class="challenge">
+                            <p class="tag tag--challenge" data-c="LOC-002">The challenge</p>
+                            <p class="challenge__lead" data-c="LOC-003">Yanki serves users across different locations, but many of its experiences depend on where the user is. Location therefore needed to become a reliable piece of context without becoming a constant source of friction.</p>
+                            <p class="challenge__label" data-c="LOC-004">Pain points:</p>
+                            <ul class="dash-list" role="list">
+                                <li data-c="LOC-005">Location is relevant across multiple experiences</li>
+                                <li data-c="LOC-006">Different services may require different levels of location precision</li>
+                                <li data-c="LOC-007">Users need control over the location Yanki uses</li>
+                                <li data-c="LOC-008">Location selection needs to work whether the user searches, moves the map pin, or uses their current location</li>
+                                <li data-c="LOC-009">The same location shouldn't need to be repeatedly configured across experiences</li>
+                            </ul>
+                        </div>
+                        <div class="arch">
+                            <p class="tag tag--arch" data-c="LOC-010">New service architecture</p>
+                            <p class="flow flow--caps" data-c="LOC-011"><span class="flow__step">SELECT</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">CONFIRM</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">SAVE</span> <span class="flow__arrow" aria-hidden="true">→</span> <span class="flow__step">REUSE</span></p>
+                        </div>
+                    </div>
+                    <div class="walk reveal">
+                        <div class="features features--2">
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="LOC-012">01</span>
+                                    <h4 class="feature__title" data-c="LOC-013">Location as shared context</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="LOC-014">Used for Al responses, services, and recommendations</li>
+                                        <li data-c="LOC-015">Powers local content and nearby experiences</li>
+                                        <li data-c="LOC-016">Saves time by eliminating repeated input</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="location-saved-addresses" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">location-saved-addresses</span><span class="ph__desc">“Select Your Location”: search, use current location, saved addresses</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="LOC-017">02</span>
+                                    <h4 class="feature__title" data-c="LOC-018">Search &amp; Map</h4>
+                                    <ul class="dash-list dash-list--compact" role="list">
+                                        <li data-c="LOC-019">Search by area or address</li>
+                                        <li data-c="LOC-020">Move the map pin</li>
+                                        <li data-c="LOC-021">Use current location</li>
+                                    </ul>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="location-map-confirm" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">location-map-confirm</span><span class="ph__desc">Map with pin, “Using this location”, “Confirm &amp; Proceed”</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature feature--wide">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="LOC-022">03</span>
+                                    <h4 class="feature__title" data-c="LOC-023">Using location across experiences</h4>
+                                </div>
+                                <div class="feature__shots shots--multi" tabindex="0" role="region" aria-label="Using location across experiences screens">
+                                    <figure class="ph ph--phone" data-image-id="location-ai-hatzalah" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">location-ai-hatzalah</span><span class="ph__desc">AI conversation “Call Hatzalah” with location card</span></div>
+                                    </figure>
+                                    <figure class="ph ph--phone" data-image-id="location-ai-route" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">location-ai-route</span><span class="ph__desc">AI conversation: route to Ahmedabad with map</span></div>
+                                    </figure>
+                                    <figure class="ph ph--phone" data-image-id="location-restaurants-nearby" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">location-restaurants-nearby</span><span class="ph__desc">Restaurants near you (New York)</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="chapter" id="personal-assistant" aria-labelledby="pa-title" data-toc-label="05 Personal Assistant">
                     <h3 class="chapter__title reveal" id="pa-title" data-c="PA-001"><span class="chapter__num">05</span> - Personal Assistant as Human Support</h3>
-                    <div class="pending" data-chrome>Stage 3 · Tagged callouts + AI vs PA comparison · PA-002 – PA-011</div>
-                    <div class="pending" data-chrome>Stage 4 · Feature gallery, 2 features · PA-012 – PA-015</div>
-                    <div class="pending" data-chrome>Stage 3 · Data table · PA-016 – PA-022</div>
+                    <div class="brief reveal">
+                        <div class="challenge">
+                            <p class="tag tag--challenge" data-c="PA-002">The challenge</p>
+                            <p class="challenge__lead" data-c="PA-003">Yanki combines AI-driven assistance with access to human support. These two experiences needed to feel connected within the same product without creating confusion about what the user was interacting with.</p>
+                        </div>
+                        <div class="statement">
+                            <p class="tag tag--question" data-c="PA-004">The UX Question</p>
+                            <p class="statement__text" data-c="PA-005">When should Yanki answer, and when should a user be connected to a human?</p>
+                        </div>
+                        <div class="versus">
+                            <p class="tag tag--arch" data-c="PA-006">New service architecture</p>
+                            <div class="compare__grid compare__grid--vs">
+                                <div class="compare__side">
+                                    <p class="kicker" data-c="PA-007">AI Conversation</p>
+                                    <p class="compare__text" data-c="PA-008"><span class="arrow-lead" aria-hidden="true">→</span> Ask, explore, generate, discover, get answers</p>
+                                </div>
+                                <div class="versus__badge"><span data-c="PA-009">VS</span></div>
+                                <div class="compare__side">
+                                    <p class="kicker" data-c="PA-010">Personal Assistant</p>
+                                    <p class="compare__text" data-c="PA-011"><span class="arrow-lead" aria-hidden="true">→</span> Request human help, coordinate tasks, get assistance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="walk reveal">
+                        <div class="features features--2">
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="PA-012">01</span>
+                                    <h4 class="feature__title" data-c="PA-013">Managing ongoing and past requests</h4>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="pa-conversation-list" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">pa-conversation-list</span><span class="ph__desc">Personal Assistant: Active Conversation card and Closed Conversations</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="feature">
+                                <div class="feature__text">
+                                    <span class="badge" data-c="PA-014">02</span>
+                                    <h4 class="feature__title" data-c="PA-015">Keeping assistance conversational</h4>
+                                </div>
+                                <div class="feature__shots">
+                                    <figure class="ph ph--phone" data-image-id="pa-conversation-thread" style="--ar: 390/858">
+                                        <div class="ph__frame" data-chrome><span class="ph__id">pa-conversation-thread</span><span class="ph__desc">Personal Assistant chat thread (Mexico trip request)</span></div>
+                                    </figure>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="table-wrap reveal">
+                        <table class="table">
+                            <thead>
+                                <tr data-c="PA-016"><th scope="col">Design decision</th><th scope="col">UX rationale</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr data-c="PA-017"><td>Separate Human Assistant from AI Conversation</td><td>Sets clear expectations about who is responding</td></tr>
+                                <tr data-c="PA-018"><td>Dedicated conversation history</td><td>Makes previous requests easier to revisit</td></tr>
+                                <tr data-c="PA-019"><td>Active Conversation card</td><td>Gives priority to the request that needs attention</td></tr>
+                                <tr data-c="PA-020"><td>Search conversations</td><td>Supports finding older requests</td></tr>
+                                <tr data-c="PA-021"><td>Separate conversation threads</td><td>Keeps different requests and their context organized</td></tr>
+                                <tr data-c="PA-022"><td>Explicit closed state</td><td>Distinguishes completed interactions from ongoing ones</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </article>
             </section>
 

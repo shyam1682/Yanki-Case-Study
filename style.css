@@ -1536,6 +1536,8 @@ svg.icon {
 /* 8. Image placeholders & screens ------------------------------------------ */
 /* Final screenshots: <figure class="shot"><img ...></figure> */
 .shot { container-type: inline-size; }
+figure.shot--hero img { border-radius: 0; box-shadow: none; background: none; mix-blend-mode: multiply; }
+.annot__screen.shot img, .feature__shots > .shot img { background: #000; }
 .shot img {
   width: 100%;
   border-radius: 24px;
